@@ -1,2 +1,2 @@
 # Luke-Rioux-Website
-This repository is a portfolio for my resume and skills. 
+This repository will be a portfolio for my resume and skills. 
